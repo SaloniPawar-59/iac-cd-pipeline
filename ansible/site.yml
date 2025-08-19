@@ -3,7 +3,7 @@
   hosts: web
   become: yes
   vars:
-    app_image: "nginxdemos/hello"   # change to your image if needed
+    app_image: "salonicg14/hello-jenkins"   # change to your image if needed
     app_name: "hello-app"
     app_port: 80
   tasks:
